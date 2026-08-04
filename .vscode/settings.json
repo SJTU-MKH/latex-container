@@ -2,8 +2,28 @@
     "files.associations": {
         ".latexmkrc": "perl"
     },
+    "[latex]": {
+        "editor.formatOnSave": false,
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4,
+        "editor.wordWrap": "wordWrapColumn",
+        "editor.wordWrapColumn": 140,
+        "editor.rulers": [
+            140
+        ]
+    },
     "latex-workshop.formatting.latex": "latexindent",
     "latex-workshop.latex.autoBuild.run": "onSave",
     "latex-workshop.latex.outDir": "../dist",
-    "latex-workshop.latex.recipe.default": "latexmk (latexmkrc)"
+    "latex-workshop.latex.recipe.default": "latexmk (latexmkrc)",
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.view.pdf.tab.editorGroup": "right",
+    "latex-workshop.view.pdf.zoom": "page-width",
+    "latex-workshop.view.pdf.scrollMode": 0,
+    "latex-workshop.view.pdf.spreadMode": 0,
+    "latex-workshop.view.pdf.hand": true,
+    "latex-workshop.view.pdf.reload.transition": "none",
+    "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+    "latex-workshop.synctex.afterBuild.enabled": true,
+    "latex-workshop.synctex.indicator": "rectangle",
 }

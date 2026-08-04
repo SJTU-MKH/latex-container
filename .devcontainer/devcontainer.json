@@ -1,6 +1,17 @@
 {
     "name": "LaTeX (TeX Live)",
-    "image": "texlive/texlive:latest",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "options": [
+            "--network=host"
+        ]
+    },
+    "runArgs": [
+        "--network=host"
+    ],
+    "containerEnv": {
+        "ANTHROPIC_BASE_URL": "http://127.0.0.1:15721"
+    },
     "mounts": [
         {
             "target": "${containerWorkspaceFolder}/build",
@@ -14,8 +25,14 @@
     },
     "customizations": {
         "vscode": {
+            "settings": {
+                "http.proxy": "",
+                "http.proxySupport": "off"
+            },
             "extensions": [
-                "James-Yu.latex-workshop"
+                "James-Yu.latex-workshop",
+                "smallmain.vscode-unify-chat-provider",
+                "anthropic.claude-code"
             ]
         }
     },
